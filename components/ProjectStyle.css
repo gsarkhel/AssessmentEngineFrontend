@@ -1,0 +1,137 @@
+/* editor.css */
+.editor-content table {
+    table-layout: fixed;
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .editor-content th,
+  .editor-content td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+  .ProseMirror ul {
+    list-style-type: disc;
+    padding-left: 20px;
+  }
+  
+  .ProseMirror ol {
+    list-style-type: decimal;
+    padding-left: 20px;
+  }
+  
+  .ProseMirror li {
+    margin-bottom: 4px;
+  }
+/* Ensures both ProseMirror and editor-content styles apply */
+.ProseMirror img,
+.editor-content img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 10px 0;
+}
+
+/* Ensure bulleted lists are properly displayed in preview content */
+.editor-content ul,
+.question-preview ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+.editor-content ol,
+.question-preview ol {
+  list-style-type: decimal;
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+.editor-content li,
+.question-preview li {
+  margin-bottom: 4px;
+  display: list-item;
+}
+
+/* CKEditor specific styles for lists */
+.ck-editor__editable ul {
+  list-style-type: disc !important;
+  padding-left: 20px !important;
+  margin: 8px 0 !important;
+}
+
+.ck-editor__editable ol {
+  list-style-type: decimal !important;
+  padding-left: 20px !important;
+  margin: 8px 0 !important;
+}
+
+.ck-editor__editable li {
+  margin-bottom: 4px !important;
+  display: list-item !important;
+}
+
+/* Ensure CKEditor list items show proper bullets/numbers */
+.ck-editor__editable ul li::marker {
+  content: "•" !important;
+}
+
+.ck-editor__editable ol li::marker {
+  content: counter(list-item) "." !important;
+}
+
+/* Additional CKEditor list styling */
+.ck-editor__editable ul li {
+  list-style-type: disc !important;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+.ck-editor__editable ol li {
+  list-style-type: decimal !important;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+/* Force list display in CKEditor */
+.ck-editor__editable ul,
+.ck-editor__editable ol {
+  display: block !important;
+}
+
+.ck-editor__editable ul li,
+.ck-editor__editable ol li {
+  display: list-item !important;
+  list-style-position: outside !important;
+}
+
+/* File input cursor styles - ensure pointer cursor on file inputs and delete button */
+input[type="file"],
+input[type="file"].file-input-custom {
+  cursor: pointer !important;
+}
+
+input[type="file"]::-webkit-file-upload-button,
+input[type="file"]::file-selector-button,
+input.file-input-custom::-webkit-file-upload-button,
+input.file-input-custom::file-selector-button {
+  cursor: pointer !important;
+}
+
+.file-delete-button,
+button.file-delete-button,
+button[title="Delete"].file-delete-button,
+.file-delete-button *,
+button.file-delete-button * {
+  cursor: pointer !important;
+}
+
+.file-input-wrapper input[type="file"],
+.file-input-wrapper input[type="file"]::-webkit-file-upload-button,
+.file-input-wrapper input[type="file"]::file-selector-button,
+.file-input-wrapper .file-delete-button,
+.file-input-wrapper button.file-delete-button {
+  cursor: pointer !important;
+}

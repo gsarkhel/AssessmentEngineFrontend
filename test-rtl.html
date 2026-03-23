@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RTL Test for Arabic Language</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .rtl-demo {
+            border: 2px solid #3685C0;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .rtl-demo[dir="rtl"] {
+            direction: rtl;
+            text-align: right;
+        }
+        
+        .rtl-demo[dir="rtl"] input,
+        .rtl-demo[dir="rtl"] textarea {
+            direction: rtl;
+            text-align: right;
+        }
+        
+        .rtl-demo[dir="rtl"] label {
+            text-align: right;
+        }
+        
+        .language-badge {
+            background: #00847E;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+        
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin: 5px 0;
+        }
+        
+        label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .delete-btn {
+            background: #D70010;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>RTL Support Test for Arabic Language</h1>
+        
+        <h2>English (LTR) Example:</h2>
+        <div class="rtl-demo" dir="ltr">
+            <div class="language-badge">English</div>
+            <label>Question Language</label>
+            <input type="text" value="English" disabled>
+            
+            <label>Upload Media For Question (optional)</label>
+            <input type="file">
+            <span style="font-size: 12px; color: #666;">JPG, PNG, MP4 can be uploaded</span>
+            
+            <label>Tags (comma-separated)</label>
+            <input type="text" placeholder="Enter tags, separated by commas">
+            
+            <label>Question Text *</label>
+            <textarea rows="4" placeholder="Enter your question text here..."></textarea>
+            
+            <label>Option 1</label>
+            <input type="text" placeholder="Enter option text">
+        </div>
+        
+        <h2>Arabic (RTL) Example:</h2>
+        <div class="rtl-demo" dir="rtl">
+            <div class="language-badge">العربية</div>
+            <label>لغة السؤال</label>
+            <input type="text" value="العربية" disabled>
+            
+            <label>تحميل الوسائط للسؤال (اختياري)</label>
+            <input type="file">
+            <span style="font-size: 12px; color: #666;">يمكن تحميل JPG, PNG, MP4</span>
+            
+            <label>العلامات (مفصولة بفواصل)</label>
+            <input type="text" placeholder="أدخل العلامات مفصولة بفواصل">
+            
+            <label>نص السؤال *</label>
+            <textarea rows="4" placeholder="أدخل نص السؤال هنا..."></textarea>
+            
+            <label>الخيار 1</label>
+            <input type="text" placeholder="أدخل نص الخيار">
+        </div>
+        
+        <h2>Implementation Notes:</h2>
+        <ul>
+            <li><strong>Language Detection:</strong> The component detects Arabic language using <code>language?.toLowerCase().startsWith("ar")</code></li>
+            <li><strong>RTL Direction:</strong> When Arabic is detected, <code>dir="rtl"</code> is applied to the main container</li>
+            <li><strong>Text Alignment:</strong> Text is right-aligned for Arabic content</li>
+            <li><strong>Input Fields:</strong> All input fields and textareas inherit RTL direction</li>
+            <li><strong>CKEditor:</strong> The rich text editor is configured with RTL support</li>
+            <li><strong>CSS Support:</strong> Additional CSS rules handle RTL-specific styling</li>
+        </ul>
+        
+        <h2>Key Features:</h2>
+        <ul>
+            <li>✅ Automatic language detection</li>
+            <li>✅ RTL text direction</li>
+            <li>✅ Right-to-left alignment</li>
+            <li>✅ Input field RTL support</li>
+            <li>✅ Rich text editor RTL support</li>
+            <li>✅ CSS-based RTL styling</li>
+            <li>✅ Responsive design</li>
+        </ul>
+    </div>
+</body>
+</html> 

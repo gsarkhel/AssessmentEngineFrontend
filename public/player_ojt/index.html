@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/player_ojt/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover" />
+    <!-- <title>Vite + React</title> -->
+    <script type="module" crossorigin src="/player_ojt/assets/index-mQWjnPn0.js"></script>
+    <link rel="stylesheet" crossorigin href="/player_ojt/assets/index-ZJOiqgrp.css">
+  </head>
+  <body>
+    <script>
+       function init() {
+        console.log('call from html ')
+        window.top.postMessage({
+          type: "init",
+        });
+
+      }
+      init()
+    </script>
+    <div id="root"></div>
+  </body>
+</html>

@@ -1,0 +1,207 @@
+{
+  "assessmentOjtOverview": {
+    "assessmentPerformanceOverview": {
+      "title": "Assessment Performance Overview",
+      "columns": [
+        {
+          "key": "id",
+          "label": "ID",
+          "sortable": true
+        },
+        {
+          "key": "title",
+          "label": "Title",
+          "sortable": true
+        },
+        {
+          "key": "attemptsMade",
+          "label": "Attempts Made",
+          "sortable": true
+        },
+        {
+          "key": "attemptDate",
+          "label": "Attempt Date",
+          "sortable": true
+        },
+        {
+          "key": "scoreAchieved",
+          "label": "Score Achieved",
+          "sortable": true
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "sortable": true
+        }
+      ],
+      "data": [
+        {
+          "id": "ASM0001",
+          "title": "Assessment Alpha",
+          "attemptsMade": "1/2",
+          "attemptDate": "2024-07-15",
+          "scoreAchieved": 85,
+          "status": "Pass",
+          "statusColor": "green"
+        },
+        {
+          "id": "ASM0002",
+          "title": "Assessment B",
+          "attemptsMade": "1/2",
+          "attemptDate": "2024-07-15",
+          "scoreAchieved": 85,
+          "status": "Pass",
+          "statusColor": "green"
+        },
+        {
+          "id": "ASM0003",
+          "title": "Assessment C",
+          "attemptsMade": "2/2",
+          "attemptDate": "2024-07-15",
+          "scoreAchieved": 85,
+          "status": "Pass",
+          "statusColor": "green"
+        },
+        {
+          "id": "ASM0004",
+          "title": "Assessment D",
+          "attemptsMade": "1/3",
+          "attemptDate": "2024-07-15",
+          "scoreAchieved": 85,
+          "status": "Pass",
+          "statusColor": "green"
+        },
+        {
+          "id": "ASM0005",
+          "title": "Assessment E",
+          "attemptsMade": "2/3",
+          "attemptDate": "2024-07-15",
+          "scoreAchieved": 85,
+          "status": "Pass",
+          "statusColor": "green"
+        }
+      ]
+    },
+    "ojtTaskListOverview": {
+      "title": "OJT Task List Overview",
+      "columns": [
+        {
+          "key": "id",
+          "label": "ID",
+          "sortable": true
+        },
+        {
+          "key": "title",
+          "label": "Title",
+          "sortable": true
+        },
+        {
+          "key": "assignedDate",
+          "label": "Assigned Date",
+          "sortable": true
+        },
+        {
+          "key": "trainingStartDate",
+          "label": "Training Start Date",
+          "sortable": true
+        },
+        {
+          "key": "trainingEndDate",
+          "label": "Training End Date",
+          "sortable": true
+        },
+        {
+          "key": "totalTasksApproved",
+          "label": "Total Tasks Approved",
+          "sortable": true
+        },
+        {
+          "key": "totalTasksRejected",
+          "label": "Total Tasks Rejected",
+          "sortable": true
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "sortable": true
+        }
+      ],
+      "data": [
+        {
+          "id": "OJTTL0001",
+          "title": "OJT Task Lists A",
+          "assignedDate": "2024-07-15",
+          "trainingStartDate": "2024-07-15",
+          "trainingEndDate": "2024-07-15",
+          "totalTasksApproved": 2,
+          "totalTasksRejected": 12,
+          "status": "Completed",
+          "statusColor": "green"
+        },
+        {
+          "id": "OJTTL0002",
+          "title": "OJT Task Lists B",
+          "assignedDate": "2024-07-15",
+          "trainingStartDate": "2024-07-15",
+          "trainingEndDate": "2024-07-15",
+          "totalTasksApproved": null,
+          "totalTasksRejected": null,
+          "status": "In Progress",
+          "statusColor": "orange"
+        },
+        {
+          "id": "OJTTL0003",
+          "title": "OJT Task Lists C",
+          "assignedDate": "2024-07-15",
+          "trainingStartDate": "2024-07-15",
+          "trainingEndDate": "2024-07-15",
+          "totalTasksApproved": 0,
+          "totalTasksRejected": 20,
+          "status": "Completed",
+          "statusColor": "green"
+        },
+        {
+          "id": "OJTTL0004",
+          "title": "OJT Task Lists D",
+          "assignedDate": "2024-07-15",
+          "trainingStartDate": "2024-07-15",
+          "trainingEndDate": "2024-07-15",
+          "totalTasksApproved": 3,
+          "totalTasksRejected": 16,
+          "status": "Completed",
+          "statusColor": "green"
+        },
+        {
+          "id": "OJTTL0005",
+          "title": "OJT Task Lists E",
+          "assignedDate": "2024-07-15",
+          "trainingStartDate": "2024-07-15",
+          "trainingEndDate": "2024-07-15",
+          "totalTasksApproved": 1,
+          "totalTasksRejected": 8,
+          "status": "Completed",
+          "statusColor": "green"
+        }
+      ]
+    },
+    "summary": {
+      "assessment": {
+        "totalAssessments": 5,
+        "totalPassed": 5,
+        "totalFailed": 0,
+        "averageScore": 85,
+        "totalAttempts": 7,
+        "maxAttempts": 13
+      },
+      "ojt": {
+        "totalTaskLists": 5,
+        "completed": 4,
+        "inProgress": 1,
+        "totalTasksApproved": 6,
+        "totalTasksRejected": 56,
+        "approvalRate": 9.68
+      }
+    }
+  
+  }
+}

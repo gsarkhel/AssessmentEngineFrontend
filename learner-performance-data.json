@@ -1,0 +1,279 @@
+{
+  "learnerPerformanceReport": {
+    "header": {
+      "title": "Learner Performance Report",
+      "subtitle": "Comprehensive overview of learner performance metrics.",
+      "actions": [
+        {
+          "id": "add-report",
+          "label": "Add Report to Schedule",
+          "type": "button",
+          "color": "blue"
+        },
+        {
+          "id": "export",
+          "label": "Export",
+          "type": "dropdown",
+          "color": "blue",
+          "icon": "dropdown-arrow"
+        }
+      ]
+    },
+    "learnerOverview": {
+      "title": "Learner Overview",
+      "profile": {
+        "name": "John Doe",
+        "userId": "STU0001",
+        "joinedDate": "Jan 15, 2023",
+        "profileImage": "profile-placeholder.jpg"
+      },
+      "performanceMetrics": {
+        "assessment": {
+          "label": "Assessment",
+          "completionRate": "85%",
+          "averageScore": "78/100",
+          "assessmentsTaken": "12",
+          "color": "blue"
+        },
+        "ojt": {
+          "label": "OJT",
+          "completionRate": "78%",
+          "averageScore": "72/100",
+          "ojtTaken": "4",
+          "color": "teal"
+        }
+      }
+    },
+    "assessmentDetails": {
+      "title": "Assessment Details",
+      "assessmentInfo": {
+        "id": "ASM0001",
+        "name": "Assessment Alpha",
+        "attemptedDate": "2025-05-15",
+        "totalQuestions": 20,
+        "marksObtained": 80,
+        "correctAnswers": 16
+      },
+      "controls": {
+        "attempts": {
+          "label": "Attempt(s)",
+          "currentValue": "Attempt 1",
+          "options": ["Attempt 1", "Attempt 2", "Attempt 3"]
+        },
+        "search": {
+          "placeholder": "Search",
+          "icon": "magnifying-glass"
+        }
+      },
+      "questionsTable": {
+        "columns": [
+          {
+            "key": "id",
+            "label": "ID",
+            "sortable": true
+          },
+          {
+            "key": "question",
+            "label": "Question",
+            "sortable": true
+          },
+          {
+            "key": "difficulty",
+            "label": "Overall Difficulty Index",
+            "sortable": true
+          },
+          {
+            "key": "status",
+            "label": "Status",
+            "sortable": true
+          }
+        ],
+        "data": [
+          {
+            "id": "QL0001",
+            "question": "Sed ut perspiciatis unde",
+            "difficulty": "Easy",
+            "status": "Correct",
+            "statusColor": "green"
+          },
+          {
+            "id": "QL0002",
+            "question": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem",
+            "difficulty": "Hard",
+            "status": "Incorrect",
+            "statusColor": "red"
+          },
+          {
+            "id": "QL0003",
+            "question": "Nam libero tempore, cum soluta nobis est",
+            "difficulty": "Medium",
+            "status": "Correct",
+            "statusColor": "green"
+          },
+          {
+            "id": "QL0004",
+            "question": "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+            "difficulty": "Easy",
+            "status": "Correct",
+            "statusColor": "green"
+          },
+          {
+            "id": "QL0005",
+            "question": "Neque porro quisquam est, qui",
+            "difficulty": "Medium",
+            "status": "Correct",
+            "statusColor": "green"
+          },
+          {
+            "id": "QL0006",
+            "question": "At vero eos et accusamus et iusto odio dignissimos",
+            "difficulty": "Hard",
+            "status": "Incorrect",
+            "statusColor": "red"
+          },
+          {
+            "id": "QL0007",
+            "question": "Duis aute irure dolor in reprehenderit in voluptate",
+            "difficulty": "Easy",
+            "status": "Correct",
+            "statusColor": "green"
+          },
+          {
+            "id": "QL0008",
+            "question": "Excepteur sint occaecat cupidatat non proident",
+            "difficulty": "Medium",
+            "status": "Correct",
+            "statusColor": "green"
+          },
+          {
+            "id": "QL0009",
+            "question": "Sunt in culpa qui officia deserunt mollit anim",
+            "difficulty": "Hard",
+            "status": "Incorrect",
+            "statusColor": "red"
+          },
+          {
+            "id": "QL0010",
+            "question": "Sed ut perspiciatis unde omnis iste natus error",
+            "difficulty": "Easy",
+            "status": "Correct",
+            "statusColor": "green"
+          },
+          {
+            "id": "QL0011",
+            "question": "Sit voluptatem accusantium doloremque laudantium",
+            "difficulty": "Medium",
+            "status": "Correct",
+            "statusColor": "green"
+          },
+          {
+            "id": "QL0012",
+            "question": "Totam rem aperiam, eaque ipsa quae ab illo inventore",
+            "difficulty": "Hard",
+            "status": "Correct",
+            "statusColor": "green"
+          },
+          {
+            "id": "QL0013",
+            "question": "Veritatis et quasi architecto beatae vitae dicta sunt",
+            "difficulty": "Easy",
+            "status": "Correct",
+            "statusColor": "green"
+          },
+          {
+            "id": "QL0014",
+            "question": "Explicabo nemo enim ipsam voluptatem quia voluptas",
+            "difficulty": "Medium",
+            "status": "Incorrect",
+            "statusColor": "red"
+          },
+          {
+            "id": "QL0015",
+            "question": "Sit aspernatur aut odit aut fugit, sed quia consequuntur",
+            "difficulty": "Hard",
+            "status": "Correct",
+            "statusColor": "green"
+          },
+          {
+            "id": "QL0016",
+            "question": "Magni dolores eos qui ratione voluptatem sequi nesciunt",
+            "difficulty": "Easy",
+            "status": "Correct",
+            "statusColor": "green"
+          },
+          {
+            "id": "QL0017",
+            "question": "Neque porro quisquam est, qui dolorem ipsum quia dolor",
+            "difficulty": "Medium",
+            "status": "Correct",
+            "statusColor": "green"
+          },
+          {
+            "id": "QL0018",
+            "question": "Sit amet, consectetur, adipisci velit, sed quia non numquam",
+            "difficulty": "Hard",
+            "status": "Incorrect",
+            "statusColor": "red"
+          },
+          {
+            "id": "QL0019",
+            "question": "Eius modi tempora incidunt ut labore et dolore magnam",
+            "difficulty": "Easy",
+            "status": "Correct",
+            "statusColor": "green"
+          },
+          {
+            "id": "QL0020",
+            "question": "Aliquam quaerat voluptatem ut enim ad minima veniam",
+            "difficulty": "Medium",
+            "status": "Correct",
+            "statusColor": "green"
+          }
+        ]
+      }
+    },
+    "summary": {
+      "totalQuestions": 20,
+      "correctAnswers": 16,
+      "incorrectAnswers": 4,
+      "accuracyRate": 80,
+      "marksObtained": 80,
+      "totalMarks": 100,
+      "difficultyBreakdown": {
+        "easy": {
+          "total": 6,
+          "correct": 6,
+          "incorrect": 0
+        },
+        "medium": {
+          "total": 8,
+          "correct": 6,
+          "incorrect": 2
+        },
+        "hard": {
+          "total": 6,
+          "correct": 4,
+          "incorrect": 2
+        }
+      }
+    },
+    "uiConfig": {
+      "colors": {
+        "primary": "blue",
+        "secondary": "teal",
+        "success": "green",
+        "error": "red",
+        "warning": "orange"
+      },
+      "difficultyColors": {
+        "easy": "green",
+        "medium": "orange",
+        "hard": "red"
+      },
+      "statusColors": {
+        "correct": "green",
+        "incorrect": "red"
+      }
+    }
+  }
+}
